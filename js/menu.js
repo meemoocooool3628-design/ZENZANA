@@ -11,7 +11,7 @@ const menuCategoriesData = [
         id: "sandwich",
         name: "ساندويتش زنزانة",
         icon: "🥪",
-        image: "assets./Delicious chicken sandwich.jfif"
+        image: "assets/Delicious chicken sandwich.jfif"
     },
     {
         id: "pasta",

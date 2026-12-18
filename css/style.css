@@ -1842,3 +1842,25 @@ margin-top: 10px;
     visibility: visible !important;
     opacity: 1 !important;
 }
+
+@media (max-width: 768px) {
+
+    .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 99999;
+    }
+
+    .mobile-menu-btn {
+        position: relative;
+        z-index: 100000;
+        pointer-events: auto;
+        cursor: pointer;
+        touch-action: manipulation;
+    }
+
+    .mobile-menu-btn i {
+        pointer-events: none;
+    }
+
+}

@@ -591,11 +591,21 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 
-    if (closeButton) {
+  if (cartButton) {
 
-        closeButton.addEventListener("click", closeCart);
+    cartButton.addEventListener("click", () => {
 
-    }
+        const drawer = document.getElementById("cartDrawer");
+
+        if (drawer.classList.contains("active")) {
+            closeCart();
+        } else {
+            openCart();
+        }
+
+    });
+
+}
 
 
     if (overlay) {
